@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+
+# Bin directory
+/bin/
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
